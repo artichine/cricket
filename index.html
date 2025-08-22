@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Shop - Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div style="background-color: darkblue; color: white;" class="text-center py-2">
+  <strong>CRICKET HAS NO BOUNDARIES 🌎🚀 SHIPPING WORLDWIDE SINCE 2012</strong>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark py-4">
+  <div class="container d-flex justify-content-center position-relative">
+    <a class="navbar-brand position-absolute top-50 start-50 translate-middle fw-bold fs-3" href="index.html" style="color:black;">
+      🏏 I'm a Cricketer
+    </a>
+
+    <button class="navbar-toggler position-absolute top-50 start-0 translate-middle-y" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav">
+       <li class="nav-item">
+  <a href="index.html" class="nav-link active">Home</a>
+</li>
+<li class="nav-item">
+  <a href="#" class="nav-link" onclick="event.preventDefault(); showAboutSection();">About</a>
+</li>
+
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <button id="backBtn" class="btn btn-warning position-absolute top-50 start-0 translate-middle-y ms-2" onclick="history.back()">
+    ← Back
+  </button>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section d-flex justify-content-center align-items-center text-white text-center">
+  <div>
+    <h1 class="display-4 fw-bold">"Your One-Stop Destination for All Things Cricket!"</h1>
+    <p class="lead">Find all your cricket gear in one place!</p>
+    <a href="#shop-category" class="btn btn-primary btn-lg mt-3">Store Visit</a>
+  </div>
+</section>
+
+<!-- Shop by Category -->
+<section id="shop-category" class="container-fluid my-5 text-center">
+  <h2 class="mb-4 fw-bold">Shop By Category</h2>
+  <div class="d-flex overflow-auto px-3 gap-4 category-scroll">
+    <div class="flex-shrink-0 text-center">
+      <img src="images/bats.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Bats" data-category="bats">
+      <h5 class="mt-2">Bats</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/balls.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Balls" data-category="balls">
+      <h5 class="mt-2">Balls</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/gloves.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Gloves" data-category="gloves">
+      <h5 class="mt-2">Gloves</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/helmets.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Helmets" data-category="helmets">
+      <h5 class="mt-2">Helmets</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/pads.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Pads" data-category="pads">
+      <h5 class="mt-2">Pads</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/shoes.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Shoes" data-category="shoes">
+      <h5 class="mt-2">Shoes</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/jerseys.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Jerseys" data-category="jerseys">
+      <h5 class="mt-2">Jerseys</h5>
+    </div>
+    <div class="flex-shrink-0 text-center">
+      <img src="images/accessories.jpg" class="img-fluid rounded shadow category-img" style="width: 200px;" alt="Accessories" data-category="accessories">
+      <h5 class="mt-2">Accessories</h5>
+    </div>
+  </div>
+</section>
+
+<!-- Promotional Range Section -->
+<section class="container my-5">
+  <div class="row g-4">
+    <!-- Women Range -->
+    <div class="col-md-6">
+      <div class="promo-banner position-relative">
+        <img src="images/feature1.jpg" class="img-fluid w-100 rounded" alt="Women Range">
+        <div class="promo-overlay">
+          <h3 class="text-white fw-bold">WOMEN RANGE</h3>
+          <a href="#" class="btn btn-outline-light mt-2">SHOP THIS</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Junior Range -->
+    <div class="col-md-6">
+      <div class="promo-banner position-relative">
+        <img src="images/feature2.jpg" class="img-fluid w-100 rounded" alt="Junior Range">
+        <div class="promo-overlay">
+          <h3 class="text-white fw-bold">JUNIOR RANGE</h3>
+          <a href="#" class="btn btn-outline-light mt-2">SHOP THIS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Extra Promotional Image -->
+<div class="promo-banner position-relative mt-4">
+  <img src="images/feature3.jpg" class="img-fluid w-100 rounded" alt="Special Promotion">
+  <div class="promo-overlay">
+    <h3 class="text-white fw-bold">LIMITED EDITION COLLECTION</h3>
+    <a href="#" class="btn btn-outline-light mt-2">EXPLORE NOW</a>
+  </div>
+</div>
+
+
+
+<!-- Gallery Modal -->
+<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-white text-dark">
+      <div class="modal-header">
+        <h5 class="modal-title" id="galleryTitle">Gallery</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner" id="galleryCarouselInner">
+            <!-- JS will inject images here -->
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- About Us Section -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="images/about-cricket.jpg" alt="Cricket Gear" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6">
+        <h2 class="mb-3">About Our Cricket Shop</h2>
+        <p>Welcome to <strong>Cricket Shop</strong> — your ultimate destination for top-quality cricket gear and equipment. Whether you're a beginner or a professional, we offer a wide selection of bats, balls, kits, and accessories to suit your needs.</p>
+        <p>Founded in 2020, our mission is to deliver authentic products and excellent service to cricket lovers around the world. Trust us to help you step up your game!</p>
+        <a href="#shop" class="btn btn-primary mt-3">Shop Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  &copy; 2025 Cricket Shop. All rights reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>
+  function showAboutSection() {
+    // Hide other sections
+    document.querySelector('.hero-section').style.display = 'none';
+    document.querySelector('#shop-category').style.display = 'none';
+    document.querySelector('#about').style.display = 'block';
+    window.scrollTo(0, 0);
+  }
+
+  // Ensure About section is hidden on initial load (optional)
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelector('#about').style.display = 'none';
+  });
+</script>
+
+</body>
+</html>

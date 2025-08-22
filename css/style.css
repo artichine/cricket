@@ -1,0 +1,154 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+h1, h2, h4 {
+  font-weight: bold;
+}
+img {
+  max-height: 200px;
+}
+.hero-section {
+  height: 800px;
+  background-image: url('../images/image1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+}
+.hero-section > div {
+  position: relative;
+  z-index: 2;
+}
+.navbar .nav-link {
+  color: #ffffff;
+  background-color: #007bff;
+  border-radius: 5px;
+  margin: 0 5px;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+.navbar .nav-link:hover {
+  background-color: #0056b3;
+  color: #fff;
+}
+.navbar .nav-link.active {
+  background-color: #ffc107;
+  color: #000;
+}
+.category-img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.category-img:hover {
+  transform: scale(1.05);
+}
+html {
+  scroll-behavior: smooth;
+}
+.category-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+.category-scroll::-webkit-scrollbar-thumb {
+  background-color: #007bff;
+  border-radius: 4px;
+}
+.promo-banner {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.promo-banner img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.promo-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.btn-custom {
+  background-color: #e91e63;  /* Use your custom color */
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #c2185b;
+  color: white;
+}
+.promo-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.promo-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.promo-banner:hover .promo-overlay {
+  opacity: 1;
+}
+.promo-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.promo-banner img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+.promo-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+  padding: 20px;
+  box-sizing: border-box;
+  z-index: 2;
+  text-align: center;
+}
+
+.promo-banner:hover .promo-overlay {
+  opacity: 1;
+}
+
+.promo-overlay h3 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.promo-overlay .btn {
+  font-size: 1rem;
+  padding: 8px 20px;
+  border-radius: 30px;
+}
